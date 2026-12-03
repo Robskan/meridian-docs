@@ -47,6 +47,7 @@
               "welcome",
               "faq",
               "acknowledgements",
+              "feedback-for-ai-agents",
               "changelog"
             ]
           },
@@ -312,6 +313,10 @@
           {
             "label": "Email us",
             "href": "mailto:care@meridian.surf"
+          },
+          {
+            "label": "Rules for AI agents",
+            "href": "/feedback-for-ai-agents"
           }
         ]
       },
