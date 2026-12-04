@@ -365,64 +365,17 @@
   "navbar": {
     "primary": {
       "type": "button",
-      "label": "meridian.surf",
+      "label": "Open Meridian",
       "href": "https://meridian.surf/determine"
     }
   },
   "footer": {
     "socials": {
-      "discord": "https://l.meridian.surf/discord",
-      "website": "https://meridian.surf"
-    },
-    "links": [
-      {
-        "header": "Meridian",
-        "items": [
-          {
-            "label": "Homepage",
-            "href": "https://meridian.surf"
-          },
-          {
-            "label": "Dashboard",
-            "href": "https://dashboard.meridian.surf/home"
-          }
-        ]
-      },
-      {
-        "header": "Support",
-        "items": [
-          {
-            "label": "Discord server",
-            "href": "/discord"
-          },
-          {
-            "label": "Help center",
-            "href": "https://help.meridian.surf"
-          },
-          {
-            "label": "Email us",
-            "href": "mailto:care@meridian.surf"
-          }
-        ]
-      },
-      {
-        "header": "Policies",
-        "items": [
-          {
-            "label": "All policies",
-            "href": "https://meridian.surf/legal"
-          },
-          {
-            "label": "Terms of Service",
-            "href": "https://meridian.surf/legal/terms"
-          },
-          {
-            "label": "Privacy Policy",
-            "href": "https://meridian.surf/legal/privacy"
-          }
-        ]
-      }
-    ]
+      "discord": "https://mrdn.gg/1lwkdow",
+      "website": "https://meridian.surf",
+      "youtube": "https://youtube.com/meridian_surf",
+      "instagram": "https://instagram.com/meridiansurf"
+    }
   },
   "search": {
     "prompt": "Search..."
@@ -459,7 +412,7 @@
     "timestamp": true
   },
   "interaction": {
-    "drilldown": false
+    "drilldown": true
   },
   "seo": {
     "indexing": "all"
@@ -473,10 +426,24 @@
   ],
   "fonts": {
     "heading": {
-      "family": "Inter"
+      "family": "Geist",
+      "weight": 700
     },
     "body": {
-      "family": "Inter"
+      "family": "Inter",
+      "weight": 400
+    }
+  },
+  "banner": {
+    "content": "Save the date! We're opening to public beta on January 15",
+    "dismissible": true,
+    "type": "info"
+  },
+  "integrations": {
+    "posthog": {
+      "apiKey": "phc_pW2hifoRNMd6fnkgq9JVa7Zv7Q8HjgXeXxHcmgzfuPLY",
+      "apiHost": "https://eu.i.posthog.com",
+      "sessionRecording": false
     }
   }
 }
