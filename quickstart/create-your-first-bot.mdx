@@ -1,0 +1,69 @@
+---
+title: "Create a bot"
+icon:
+  name: "bot"
+  style: "regular"
+  library: "lucide"
+description: "Connect your Discord bot to Meridian in three quick steps."
+---
+
+import { SuggestedArticle } from "/snippets/suggested-article.jsx";
+
+After onboarding, you'll land on a page where you can create your first bot. It takes three short steps.
+
+## 1. Agree to Discord's policies
+
+Your bot runs on Discord, so you're responsible for following Discord's rules. That includes anything your bot does while it's hosted on Meridian. Please read these three documents:
+
+- [Terms of Service](https://discord.com/terms): rules for using Discord as a platform.
+- [Developer Terms of Service](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service): rules for bots and the Discord API.
+- [Privacy Policy](https://discord.com/privacy): how Discord handles user data.
+
+Then tick **I have read and agree to Discord's policies**.
+
+## 2. Agree to Meridian's policies
+
+Next, read our [Service Provider Agreement](https://meridian.surf/compliance/service-provider). It explains how we host your bot, what uptime you can expect and what we expect from you.
+
+Tick **I have read and agree to Meridian's service provider agreement** to continue.
+
+## 3. Add your bot
+
+Choose how you want to start. Open the option that fits you.
+
+<AccordionGroup>
+  <Accordion title="I have a bot" icon="circle-check">
+    Pick this if you've already created a bot in the [Discord Developer Portal](https://discord.com/developers/applications).
+
+    1. Copy your bot token. If you don't have it anymore, open your application in the Developer Portal, go to the **Bot** tab and click **Reset Token**.
+    2. Go back to Meridian and paste the token into the field.
+    3. Meridian loads your bot's details, and you're ready to go.
+
+    <Note>
+      Make sure your bot's intents are turned on. In the Developer Portal, open the **Bot** tab, scroll to **Privileged Gateway Intents** and turn on **Presence Intent**, **Server Members Intent** and **Message Content Intent**. Without them, some features won't work properly.
+    </Note>
+  </Accordion>
+
+  <Accordion title="I'm creating a new bot" icon="plus">
+    Pick this if you're starting from scratch. Here's how to create a bot on Discord:
+
+    1. Go to the [Discord Developer Portal](https://discord.com/developers/applications) and click **New Application**.
+    2. Give it a name, accept Discord's terms and click **Create**.
+    3. Open the **Bot** tab. Here you can also set your bot's name and profile picture.
+    4. Click **Reset Token** and copy your token.
+    5. Go back to Meridian and paste the token into the field.
+    6. Meridian loads your bot's details, and you're ready to go.
+
+    <Warning>
+      Treat your bot token like a password. Anyone who has it can control your bot. Never share it or post it anywhere.
+    </Warning>
+
+    <Note>
+      Make sure your bot's intents are turned on. On the **Bot** tab, scroll to **Privileged Gateway Intents** and turn on **Presence Intent**, **Server Members Intent** and **Message Content Intent**. Without them, some blocks won't work.
+    </Note>
+  </Accordion>
+</AccordionGroup>
+
+<Card title="Suggested article" icon="sparkles" href="quickstart/action-blocks" cta="Jump to article">
+  Action blocks: learn what each block does and start building your bot's first command.
+</Card>

@@ -264,6 +264,97 @@
           }
         ],
         "description": "Dashboards for your bot's users"
+      },
+      {
+        "product": "Meridian v2 Docs",
+        "icon": "test-tube-diagonal",
+        "color": {
+          "light": "#5E91FF",
+          "dark": "#5E91FF"
+        },
+        "description": "Everything you need to build Discord bots without code on Meridian.",
+        "hidden": true,
+        "pages": [
+          "welcome-2",
+          "how-we-differ",
+          {
+            "group": "Quickstart",
+            "pages": [
+              "create-an-account",
+              "quickstart/create-your-first-bot",
+              "quickstart/action-blocks"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account/usernames"
+            ]
+          },
+          {
+            "group": "Builder",
+            "pages": [
+              "introduction-to-the-builder",
+              {
+                "group": "Action blocks",
+                "pages": [
+                  {
+                    "group": "Messages",
+                    "pages": []
+                  },
+                  {
+                    "group": "API & Third Party",
+                    "pages": []
+                  },
+                  {
+                    "group": "Loops",
+                    "pages": []
+                  },
+                  {
+                    "group": "Logic",
+                    "pages": []
+                  },
+                  {
+                    "group": "Roles",
+                    "pages": []
+                  },
+                  {
+                    "group": "Channels",
+                    "pages": []
+                  },
+                  {
+                    "group": "Voice",
+                    "pages": []
+                  },
+                  {
+                    "group": "Variables & Data Storage",
+                    "pages": []
+                  },
+                  {
+                    "group": "Users",
+                    "pages": []
+                  },
+                  {
+                    "group": "Functions",
+                    "pages": []
+                  },
+                  {
+                    "group": "Other",
+                    "pages": []
+                  },
+                  {
+                    "group": "Settings",
+                    "pages": []
+                  }
+                ]
+              },
+              {
+                "group": "Configuration",
+                "pages": []
+              }
+            ]
+          }
+        ]
       }
     ]
   },

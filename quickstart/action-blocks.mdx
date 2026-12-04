@@ -1,0 +1,109 @@
+---
+title: "Action blocks"
+icon:
+  name: "workflow"
+  style: "regular"
+  library: "lucide"
+---
+
+Action blocks are the steps in a Meridian flow. You connect them on the canvas to define what your bot does when a command runs, an event fires, or a function is called. 
+
+A flow always starts with exactly one entry block: a Command, Event, or Function. The builder places those "root" blocks for you and below them and you add your own action blocks. Action blocks you place will run in chronological order from top to bottom.
+
+## A first flow
+
+We'll create a simple first command called `/hello` that sends a greeting back to the user.
+
+1. Every command flow begins with a Command block, already on the canvas.
+2. In the right-hand sidebar, set the Discord slash command name to `hello` and give it a short description. Next, click Save changes in the top-right of your screen. After a few seconds, the command will be registered at Discord.<br /><br />Commands usually take a few minutes to appear in Discord. To speed up this process, you can press CTRL + R to forcefully restart your Discord client, which will reload all available commands. This will make your newly created command show up.
+3. Add a [Send a Message](/builder/action-blocks/messages/send-message) block. Draw a connection from the bottom handle of the Command block to it.
+4. Open **Edit content** and write your greeting, for example `Hello, {user.name}!`.
+5. Set the action to Send, in the current channel or as a reply. When someone runs `/hello` in Discord, the Command block starts and Send a Message posts the greeting.
+
+## How blocks connect
+
+- **Entry blocks** (Command, Event, Function) start a flow. Every flow has exactly one.
+- **Action blocks** run in order along connections, from top to bottom on the canvas.
+- **System blocks** (Error handler, Branch, After loop, Command option) are added by the builder when you need them. They don't appear in the palette. On a command canvas, the Command block and an Error handler are always there. The Error handler runs if the command throws or fails.
+
+## Categories
+
+Every block belongs to a category in the palette. Search the palette, or pick a category below to see all its blocks.
+
+<CardGroup cols={2}>
+  <Card title="Command flow" href="/builder/action-blocks/command-flow">
+    Start a flow from a slash command, prefix command or context menu action.
+  </Card>
+
+  <Card title="Event flow" href="/builder/action-blocks/event-flow">
+    Start a flow when Discord emits an event, or when a webhook hits your bot.
+  </Card>
+
+  <Card title="Function flow" href="/builder/action-blocks/function-flow">
+    The starting block for a reusable function, called from Execute a Function.
+  </Card>
+
+  <Card title="Messages" href="/builder/action-blocks/messages">
+    Send, edit, delete, pin, react to and forward Discord messages.
+  </Card>
+
+  <Card title={"API & Third Party"} href="/builder/action-blocks/api-and-third-party">
+    Call external HTTP APIs, or send a prompt to an AI model with your own key.
+  </Card>
+
+  <Card title="Loops" href="/builder/action-blocks/loops">
+    Repeat part of a flow by condition, count or items in a collection.
+  </Card>
+
+  <Card title="Logic" href="/builder/action-blocks/logic">
+    Split the flow with If, Else if and Else branches.
+  </Card>
+
+  <Card title="Roles" href="/builder/action-blocks/roles">
+    Create, edit, assign and remove server roles.
+  </Card>
+
+  <Card title="Channels" href="/builder/action-blocks/channels">
+    Create and manage channels, forum posts and hosted transcripts.
+  </Card>
+
+  <Card title="Voice" href="/builder/action-blocks/voice">
+    Join, move, mute and manage voice channel state.
+  </Card>
+
+  <Card title={"Variables & Data storage"} href="/builder/action-blocks/variables-and-data-storage">
+    Store data for one run, or keep it in Storage across runs.
+  </Card>
+
+  <Card title="Users" href="/builder/action-blocks/users">
+    Kick, ban, time out or rename a member, or make the bot leave a server.
+  </Card>
+
+  <Card title="Functions" href="/builder/action-blocks/functions">
+    Call a reusable function flow from a command or event.
+  </Card>
+
+  <Card title="Other" href="/builder/action-blocks/other">
+    Wait, wait for an interaction, work with text or write to your bot logs.
+  </Card>
+
+  <Card title="Settings" href="/builder/action-blocks/settings">
+    Change the bot's prefix, status or profile, or restart it.
+  </Card>
+
+  <Card title="Developer" href="/builder/action-blocks/developer">
+    Testing blocks for the Meridian team only.
+  </Card>
+</CardGroup>
+
+<Note>
+  The [Developer](/builder/action-blocks/developer) category is only for the Meridian team. Its one block, [Post flow error card](/builder/action-blocks/developer/post-flow-error-card), only shows up in the palette for Meridian team accounts.
+</Note>
+
+## Variables
+
+Many blocks accept variables in their text fields, such as `{user.name}`, `{channel.id}` and `{vars.myVar}`. Temporary variables last for one run. Storage variables are kept across runs.
+
+## What's next
+
+Ready to build a real command? Start with the [Command](/builder/action-blocks/command-flow/command-start) block. It covers trigger types, names, options and test mode.
