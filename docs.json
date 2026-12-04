@@ -273,7 +273,6 @@
           "dark": "#5E91FF"
         },
         "description": "Everything you need to build Discord bots without code on Meridian.",
-        "hidden": true,
         "pages": [
           "welcome/v2",
           "about/how-we-differ",
