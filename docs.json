@@ -1,12 +1,12 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "almond",
+  "theme": "luma",
   "name": "Meridian",
   "description": "Step-by-step guides, product updates, and more for Meridian.",
   "colors": {
-    "primary": "#141414",
-    "light": "#e9e9e9",
-    "dark": "#111111"
+    "primary": "#5E91FF",
+    "light": "#C5D5F7",
+    "dark": "#5E91FF"
   },
   "favicon": {
     "light": "/images/favicon.svg",
@@ -447,8 +447,8 @@
   },
   "background": {
     "color": {
-      "light": "#e0e0e0",
-      "dark": "#0e0e0e"
+      "light": "#F2F6FF",
+      "dark": "#061D4E"
     }
   },
   "thumbnails": {
