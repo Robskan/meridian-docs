@@ -275,12 +275,12 @@
         "description": "Everything you need to build Discord bots without code on Meridian.",
         "hidden": true,
         "pages": [
-          "welcome-2",
-          "how-we-differ",
+          "welcome/v2",
+          "about/how-we-differ",
           {
             "group": "Quickstart",
             "pages": [
-              "create-an-account",
+              "quickstart/create-an-account",
               "quickstart/create-your-first-bot",
               "quickstart/action-blocks"
             ]
